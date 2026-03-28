@@ -12,9 +12,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $username = $_POST['username'];
     $password = $_POST['password'];
 
-    // echo "<p>this is my username:" . " $username</p>";
-    // echo "<br>";
-    // echo "this is my password:" . " $password";
+    // below code is just for show as you will get the data after form submit. Don't echo the real application credential like here.
+    // :: this is for understanding purpose only ::
+    echo "<p>this is my username:" . " $username</p>";
+    echo "<br>";
+    echo "this is my password:" . " $password";
 
     // now need sql a prepared sql query to insert in the database table or column i have created in mysql
     // :: i have used query with two column name and also placeholder 
